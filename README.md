@@ -15,10 +15,10 @@ A responsive banking dashboard built using HTML, CSS, and JavaScript.
 - JavaScript
 
 ## 📸 Preview
-(Add screenshot here)
+![Banking App Preview](./preview.png)
 
 ## 🌐 Live Demo
-(Add link after deployment)
+**[Try it Live ] (https://mehaksharma28971-star.github.io/simple-banking-app)**
 
 ## 📚 What I Learned
 - DOM manipulation
